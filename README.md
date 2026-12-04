@@ -6,9 +6,6 @@ Treball de recerca que construeix una xarxa neuronal des de zero per investigar 
 
 > Entenem realment com pensa una IA, o és una caixa negra?
 
-## Hipòtesi
-
-Si construeixo una xarxa neuronal des de zero i en aprenc tant les matemàtiques com la programació, seré capaç d'explicar i traçar amb total precisió el motiu pel qual la IA pren cada decisió concreta. 
 ## Tecnologies
 
 - **Python 3.10+**
