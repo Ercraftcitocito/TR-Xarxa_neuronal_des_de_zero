@@ -19,6 +19,9 @@ Cap llibreria d'alt nivell (TensorFlow, PyTorch, Keras). Tot implementat manualm
 
 ### Requisits
 
+Descarregar [python](https://www.python.org/downloads) per Windows
+
+Descarregar dependencies:
 ```bash
 pip install numpy matplotlib pandas
 ```
