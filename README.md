@@ -25,7 +25,7 @@ Cap llibreria d'alt nivell (TensorFlow, PyTorch, Keras). Tot implementat manualm
 ```bash
 pip install numpy matplotlib pandas
 ```
-## Dependències del sistema
+Dependències del sistema:
 
 Aquest projecte fa servir `tkinter`.
 
