@@ -19,14 +19,14 @@ Cap llibreria d'alt nivell (TensorFlow, PyTorch, Keras). Tot implementat manualm
 
 ### Requisits
 
-Descarregar [python](https://www.python.org/downloads) per Windows
+1. Descarregar [python](https://www.python.org/downloads) per Windows
 
-Descarregar dependencies:
+2. Descarregar dependencies:
 ```bash
 pip install numpy matplotlib pandas
 ```
 
-Afegeix aquests [archius .csv](https://www.kaggle.com/datasets/oddrationale/mnist-in-csv) a la carpeta anomenada MNIST.
+3. Afegeix aquests [archius .csv](https://www.kaggle.com/datasets/oddrationale/mnist-in-csv) a la carpeta anomenada MNIST.
 
 ## Àmbit acadèmic
 
