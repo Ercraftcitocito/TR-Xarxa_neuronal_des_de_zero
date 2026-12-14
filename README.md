@@ -19,22 +19,19 @@ Cap llibreria d'alt nivell (TensorFlow, PyTorch, Keras). Tot implementat manualm
 
 ### Requisits
 
-1. Descarregar [python](https://www.python.org/downloads) per Windows
+1. Descarregar python:
 
-2. Descarregar dependencies:
-```bash
-pip install numpy matplotlib pandas
-```
-Dependències del sistema:
-
-Aquest projecte fa servir `tkinter`.
-
-- **Windows**: no cal fer res, ja ve inclòs amb Python.
-- **macOS**: si vas instal·lar Python des de python.org, no cal fer res. Si el vas instal·lar amb Homebrew: `brew install python-tk`
-- **Linux**:
+- **Windows**: Descarregar [python](https://www.python.org/downloads) per Windows
+- **macOS**: si vas instal·lar [python](https://www.python.org/downloads) des de la web. Si el vas instal·lar amb Homebrew: `brew install python-tk`
+- **Linux**: Descarrega python si no esta descarregat.
   - Fedora: `sudo dnf install python3-pillow-tk`
   - Ubuntu/Debian: `sudo apt-get install python3-pil.imagetk python3-tk`
   - Arch: `sudo pacman -S tk`
+
+3. Descarregar dependencies:
+```bash
+pip install numpy matplotlib pandas
+```
 
 3. Afegeix aquests [archius .csv](https://www.kaggle.com/datasets/oddrationale/mnist-in-csv) a la carpeta anomenada MNIST.
 
