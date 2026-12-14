@@ -28,7 +28,7 @@ Cap llibreria d'alt nivell (TensorFlow, PyTorch, Keras). Tot implementat manualm
   - Ubuntu/Debian: `sudo apt-get install python3-pil.imagetk python3-tk`
   - Arch: `sudo pacman -S tk`
 
-3. Descarregar dependencies:
+2. Descarregar dependencies:
 ```bash
 pip install numpy matplotlib pandas
 ```
