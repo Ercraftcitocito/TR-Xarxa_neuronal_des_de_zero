@@ -15,6 +15,8 @@ Treball de recerca que construeix una xarxa neuronal des de zero per investigar 
 
 Cap llibreria d'alt nivell (TensorFlow, PyTorch, Keras). Tot implementat manualment.
 
+La font original dels archius utilitzats per entrenar a la IA: [MNIST-in-csv](https://www.kaggle.com/datasets/oddrationale/mnist-in-csv)
+
 ## Execució
 
 ### Requisits
