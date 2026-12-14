@@ -39,4 +39,3 @@ pip install numpy matplotlib pandas
 
 - **Matèries:** Matemàtiques, Programació
 - **Nivell:** Batxillerat
-- **Autor:** Eric Vilarrubla
