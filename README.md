@@ -21,7 +21,7 @@ La font original dels archius utilitzats per entrenar a la IA: [MNIST-in-csv](ht
 
 ### Requisits
 
-1. Descarregar python:
+**1. Descarregar python**
 
 - **Windows**: Descarregar [python](https://www.python.org/downloads) per Windows
 - **macOS**: si vas instal·lar [python](https://www.python.org/downloads) des de la web. Si el vas instal·lar amb Homebrew: `brew install python-tk`
@@ -30,12 +30,17 @@ La font original dels archius utilitzats per entrenar a la IA: [MNIST-in-csv](ht
   - Ubuntu/Debian: `sudo apt-get install python3-pil.imagetk python3-tk`
   - Arch: `sudo pacman -S tk`
 
-2. Descarregar dependencies:
+**2. Descarregar dependencies**
 ```bash
 pip install numpy matplotlib pandas
 ```
 
-3. Afegeix aquests [archius .csv](https://www.kaggle.com/datasets/oddrationale/mnist-in-csv) a la carpeta anomenada MNIST.
+**3. Execució**
+
+Descarrega el projecte des de [Releases](https://github.com/Ercraftcitocito/TR-Xarxa_neuronal_des_de_zero/releases/latest/TR-Xarxa_neuronal_des_de_zero.zip).
+
+  1. Executa `train.py` per entrenar la xarxa neuronal.
+  2. Un cop finalitzat l'entrenament, executa `paint.py` per iniciar l'aplicació gràfica per interactuar amb la IA.
 
 ## Àmbit acadèmic
 
